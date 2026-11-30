@@ -150,4 +150,8 @@
   <Project Path="Configure.vcxproj" Id="642ce41d-be3f-8f67-0eba-5b76893a7ff7">
     <Build Solution="Debug|x64" Project="false" />
   </Project>
+  <Project Path="WSL.vcxproj" Id="c0bc6abe-3149-75de-b2f8-a4ea8f1223ed">
+    <BuildType Solution="MinSizeRel|*" Project="Release" />
+    <BuildType Solution="RelWithDebInfo|*" Project="Debug" />
+  </Project>
 </Solution>
