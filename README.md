@@ -35,12 +35,14 @@ pointed to by `VCPKG_ROOT`. If this is not set, the script will create a
 system and build the required libraries. This is a one-time operation, and will
 take some time to complete.
 
-For "point and click" support, Visual Studio solutions (2022 .sln & 2026 .slnx)
-are provided in this sample to build the application. On creating your own app,
-you will find a large number of solution projects are not present in the
-solution. Simply do a build on the `Configure` project to execute the
-`configure_vs.bat`. The solution should then be updated with the new projects
-and then be ready for development.
+### Visual Studio 2026
+
+For "point and click" support, Visual Studio 2026 solutions has been provided
+in this sample to build the application and all libraries. After opening the
+first time, simply do a build on the `Configure` project to execute the
+`configure_vs.bat`. The solution should then be updated (right click, reload)
+so the CMake generated projects are available. Then the Build All will function
+and you are ready for development.
 
 ## Linux
 
