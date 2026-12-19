@@ -25,10 +25,11 @@ while [ -n "$1" ]; do
       echo "=========================================================================="
       ;;
     build)
-      if [ ! -d "${BUILD_DIR}/ptlib/CMakeCache.txt" ] || \
-         [ ! -d "${BUILD_DIR}/opal/CMakeCache.txt" ] || \
-         [ ! -d "${BUILD_DIR}/app/CMakeCache.txt" ]
+      if [ ! -f "${BUILD_DIR}/ptlib/CMakeCache.txt" ] || \
+         [ ! -f "${BUILD_DIR}/opal/CMakeCache.txt" ] || \
+         [ ! -f "${BUILD_DIR}/app/CMakeCache.txt" ]
       then
+        echo "CMakeCache.txt not found."
         $0 configure
       fi
       echo "Building the project..."
