@@ -81,8 +81,9 @@ if not exist "%OPAL_SRC%\CMakeLists.txt" (
   exit /b 1
 )
 
-set "PTLIB_BUILD=.\build\ptlib"
-set "OPAL_BUILD=.\build\opal"
+set "PTLIB_BUILD=.\build\Windows\ptlib"
+set "OPAL_BUILD=.\build\Windows\opal"
+set "APP_BUILD=.\build\Windows\app"
 
 echo ==========================================================================
 echo Configuring PTLib (%PTLIB_SRC%) with "%GENERATOR%"
@@ -122,14 +123,14 @@ if exist "%OPAL_BUILD%\vcpkg_installed\." (
 
 echo ==========================================================================
 echo Configuring the application with "%GENERATOR%"
-if exist "build\App\CMakeCache.txt" (
-  findstr /I /C:"%VCPKG_DIR:\=/%/scripts/buildsystems/vcpkg.cmake" "build\App\CMakeCache.txt" >nul
+if exist "%APP_BUILD%\CMakeCache.txt" (
+  findstr /I /C:"%VCPKG_DIR:\=/%/scripts/buildsystems/vcpkg.cmake" "%APP_BUILD%\CMakeCache.txt" >nul
   if errorlevel 1 (
-    echo Removing build\App because it was configured with a different vcpkg.
-    rmdir /s /q "build\App"
+    echo Removing %APP_BUILD% because it was configured with a different vcpkg.
+    rmdir /s /q "%APP_BUILD%"
   )
 )
-cmake -S . -B build\App -G "%GENERATOR%" -A x64 %TOOLCHAIN% %VCPKG_INSTALLED% -U OPENSSL_* -DAPP_PTLIB_DIR="%PTLIB_BUILD%" -DAPP_OPAL_DIR="%OPAL_BUILD%"
+cmake -S . -B "%APP_BUILD%" -G "%GENERATOR%" -A x64 %TOOLCHAIN% %VCPKG_INSTALLED% -U OPENSSL_* -DAPP_PTLIB_DIR="%PTLIB_BUILD%" -DAPP_OPAL_DIR="%OPAL_BUILD%"
 if errorlevel 1 exit /b 1
 
 echo ==========================================================================

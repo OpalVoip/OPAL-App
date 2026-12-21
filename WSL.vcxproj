@@ -67,7 +67,7 @@
     <NMakeCleanCommandLine>wsl ./build.sh clean</NMakeCleanCommandLine>
     <NMakeReBuildCommandLine>wsl ./build.sh clean build</NMakeReBuildCommandLine>
     <NMakePreprocessorDefinitions>_DEBUG;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
-    <OutDir>D:\Work\OPAL-App\build\Linux\</OutDir>
+    <OutDir>$(SolutionDir)\build</OutDir>
     <IntDir>$(OutDir)</IntDir>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
@@ -87,6 +87,8 @@
     <NMakeCleanCommandLine>wsl ./build.sh clean</NMakeCleanCommandLine>
     <NMakeReBuildCommandLine>wsl ./build.sh clean build</NMakeReBuildCommandLine>
     <NMakePreprocessorDefinitions>NDEBUG;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <OutDir>$(SolutionDir)\build</OutDir>
+    <IntDir>$(OutDir)</IntDir>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <Manifest>
