@@ -29,7 +29,6 @@
       <BuildDependency Project="build/Windows/opal/plugins/mpeg4_ffmpeg_ptplugin.vcxproj" />
       <BuildDependency Project="build/Windows/opal/plugins/openh264_ptplugin.vcxproj" />
       <BuildDependency Project="build/Windows/opal/plugins/opus_ptplugin.vcxproj" />
-      <BuildDependency Project="build/Windows/opal/plugins/sample_lid_ptplugin.vcxproj" />
       <BuildDependency Project="build/Windows/opal/plugins/silk_ptplugin.vcxproj" />
       <BuildDependency Project="build/Windows/opal/plugins/vp8_webm_ptplugin.vcxproj" />
       <BuildDependency Project="build/Windows/opal/ZERO_CHECK.vcxproj" />
@@ -82,10 +81,6 @@
       <Build Solution="*|x86" Project="false" />
     </Project>
     <Project Path="build/Windows/opal/plugins/opus_ptplugin.vcxproj" Id="18b00667-fdd2-3a69-bea3-eb97129ba429">
-      <BuildDependency Project="build/Windows/opal/ZERO_CHECK.vcxproj" />
-      <Build Solution="*|x86" Project="false" />
-    </Project>
-    <Project Path="build/Windows/opal/plugins/sample_lid_ptplugin.vcxproj" Id="b9c4da2f-7155-3a6c-b731-1d3413057386">
       <BuildDependency Project="build/Windows/opal/ZERO_CHECK.vcxproj" />
       <Build Solution="*|x86" Project="false" />
     </Project>
