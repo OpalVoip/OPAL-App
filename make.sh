@@ -12,6 +12,12 @@ function usage() {
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 BUILD_DIR="${ROOT}/build/linux"
 
+if [ "$(uname)" = "Darwin" ]; then
+  NPROC=$(sysctl -n hw.ncpu)
+else
+  NPROC=$(nproc)
+fi
+
 while [ -n "$1" ]; do
   case "$1" in
     configure)
@@ -33,11 +39,11 @@ while [ -n "$1" ]; do
         $0 configure
       fi
       echo "Building the project..."
-      cmake --build "${BUILD_DIR}/ptlib" -j $(nproc)
+      cmake --build "${BUILD_DIR}/ptlib" -j $NPROC
       echo "=========================================================================="
-      cmake --build "${BUILD_DIR}/opal" -j $(nproc)
+      cmake --build "${BUILD_DIR}/opal" -j $NPROC
       echo "=========================================================================="
-      cmake --build "${BUILD_DIR}/app" -j $(nproc)
+      cmake --build "${BUILD_DIR}/app" -j $NPROC
       echo "=========================================================================="
       ;;
     clean)
