@@ -63,9 +63,9 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <NMakeBuildCommandLine>wsl ./build.sh build</NMakeBuildCommandLine>
-    <NMakeCleanCommandLine>wsl ./build.sh clean</NMakeCleanCommandLine>
-    <NMakeReBuildCommandLine>wsl ./build.sh clean build</NMakeReBuildCommandLine>
+    <NMakeBuildCommandLine>wsl ./make.sh build</NMakeBuildCommandLine>
+    <NMakeCleanCommandLine>wsl ./make.sh clean</NMakeCleanCommandLine>
+    <NMakeReBuildCommandLine>wsl ./make.sh clean build</NMakeReBuildCommandLine>
     <NMakePreprocessorDefinitions>_DEBUG;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
     <OutDir>$(SolutionDir)\build</OutDir>
     <IntDir>$(OutDir)</IntDir>
@@ -83,9 +83,9 @@
     <NMakePreprocessorDefinitions>WIN32;NDEBUG;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <NMakeBuildCommandLine>wsl ./build.sh build</NMakeBuildCommandLine>
-    <NMakeCleanCommandLine>wsl ./build.sh clean</NMakeCleanCommandLine>
-    <NMakeReBuildCommandLine>wsl ./build.sh clean build</NMakeReBuildCommandLine>
+    <NMakeBuildCommandLine>wsl ./make.sh build</NMakeBuildCommandLine>
+    <NMakeCleanCommandLine>wsl ./make.sh clean</NMakeCleanCommandLine>
+    <NMakeReBuildCommandLine>wsl ./make.sh clean build</NMakeReBuildCommandLine>
     <NMakePreprocessorDefinitions>NDEBUG;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
     <OutDir>$(SolutionDir)\build</OutDir>
     <IntDir>$(OutDir)</IntDir>
