@@ -10,11 +10,12 @@ function usage() {
 [ -n "$1" ] || usage
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-BUILD_DIR="${ROOT}/build/linux"
 
 if [ "$(uname)" = "Darwin" ]; then
+  BUILD_DIR="${ROOT}/build/macos"
   NPROC=$(sysctl -n hw.ncpu)
 else
+  BUILD_DIR="${ROOT}/build/linux"
   NPROC=$(nproc)
 fi
 
