@@ -112,6 +112,33 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <None Include="build.sh" />
+    <None Include="ptlib\include\ptlib\unix\ptlib.inl" />
+    <None Include="ptlib\src\ptlib\unix\macaudio.mm" />
+    <None Include="ptlib\src\ptlib\unix\macvidcap.mm" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ptlib\include\ptlib\unix\platform.h" />
+    <ClInclude Include="ptlib\include\ptlib\unix\shmvideo.h" />
+    <ClInclude Include="ptlib\src\ptlib\unix\opensles_wrap.hpp" />
+    <ClInclude Include="ptlib\src\ptlib\unix\uerror.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ptlib\src\ptlib\unix\assert.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\channel.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\config.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\dummyaudio.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\dummyvideo.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\opensl_es.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\osutil.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\pipechan.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\serchan.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\shmvideo.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\socket.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\speech_festival.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\svcproc.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\tlib.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\udll.cxx" />
+    <ClCompile Include="ptlib\src\ptlib\unix\uicmp.cxx" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
