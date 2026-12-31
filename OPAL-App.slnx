@@ -18,6 +18,7 @@
     </Project>
   </Folder>
   <Folder Name="/CMake/OPAL/">
+    <File Path="build/Windows/opal/plugins/aac_ptplugin.vcxproj" />
     <Project Path="build/Windows/opal/ALL_BUILD.vcxproj" Id="ea0fd986-41d0-39dd-b6c7-b2e5417e3a3a">
       <BuildDependency Project="build/Windows/opal/opal.vcxproj" />
       <BuildDependency Project="build/Windows/opal/plugins/gsmamrcodec_ptplugin.vcxproj" />
